@@ -1,9 +1,26 @@
-import { useState } from "react";
-import { Link, Outlet } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, Outlet, useLocation } from "react-router-dom";
 import { ArrowUpRight, BriefcaseBusiness, Menu, X } from "lucide-react";
 
 export default function PublicLayout() {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  const location = useLocation();
+
+  useEffect(() => {
+    if (!location.hash) return;
+
+    const sectionId = location.hash.substring(1);
+
+    const timer = setTimeout(() => {
+      document.getElementById(sectionId)?.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }, 100);
+
+    return () => clearTimeout(timer);
+  }, [location.pathname, location.hash]);
   return (
     <div className="flex min-h-screen flex-col bg-[#F4EFE6] text-[#28242A]">
       {/* Floating Navbar */}
@@ -13,7 +30,13 @@ export default function PublicLayout() {
           {/* Logo */}
           <Link
             to="/"
-            onClick={() => setMenuOpen(false)}
+            onClick={() => {
+              setMenuOpen(false);
+              window.scrollTo({
+                top: 0,
+                behavior: "smooth",
+              });
+            }}
             className="flex items-center gap-3"
           >
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#C76B4A] text-white">

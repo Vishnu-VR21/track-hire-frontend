@@ -110,21 +110,6 @@ export default function LandingPage() {
                 <MoveUpRight size={17} />
               </a>
             </div>
-
-            <div className="mt-12 flex items-center gap-3 text-sm text-[#77706D]">
-              <div className="flex -space-x-2">
-                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#F4EFE6] bg-[#85866B] text-xs font-bold text-white">
-                  T
-                </div>
-                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#F4EFE6] bg-[#C76B4A] text-xs font-bold text-white">
-                  H
-                </div>
-                <div className="flex h-8 w-8 items-center justify-center rounded-full border-2 border-[#F4EFE6] bg-[#7772A8] text-xs font-bold text-white">
-                  J
-                </div>
-              </div>
-              <span>A calmer way to manage your job search.</span>
-            </div>
           </div>
 
           {/* Dashboard preview */}
@@ -215,18 +200,7 @@ export default function LandingPage() {
                 <CircleCheck className="ml-auto text-[#85866B]" size={20} />
               </div>
             </div>
-
-            <div className="absolute -bottom-7 -right-3 hidden items-center gap-3 rounded-xl border border-[#28242A]/10 bg-white p-4 shadow-xl sm:flex">
-              <div className="rounded-lg bg-[#C76B4A]/10 p-2 text-[#C76B4A]">
-                <Check size={18} />
-              </div>
-              <div>
-                <p className="text-xs font-bold">Nothing gets lost.</p>
-                <p className="text-[10px] text-[#938B85]">
-                  Keep everything organized.
-                </p>
-              </div>
-            </div>
+            
           </div>
         </section>
 
@@ -238,7 +212,7 @@ export default function LandingPage() {
         {/* Features */}
         <section
           id="features"
-          className="mx-auto max-w-7xl px-6 py-24 lg:px-10"
+          className="mx-auto max-w-7xl px-6 py-24 lg:px-10 scroll-mt-28"
         >
           <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr]">
             <div>
@@ -290,7 +264,7 @@ export default function LandingPage() {
         </section>
 
         {/* How it works */}
-        <section id="how-it-works" className="bg-[#28242A] text-[#F4EFE6]">
+        <section id="how-it-works" className="bg-[#28242A] text-[#F4EFE6] scroll-mt-28">
           <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:px-10">
             <div>
               <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#D99578]">
